@@ -12,9 +12,6 @@
   --kh-purple: #7c4fe0;
   --kh-purple-2: #b06ee0;
   --kh-direct: #0f9d78;
-  --kh-adjacent: #2f6fed;
-  --kh-ramp: #c9791b;
-  --kh-danger: #c0392b;
   --kh-rotate-1: #2f6fed;
   --kh-rotate-2: #0f9d78;
   --kh-rotate-3: #c9791b;
@@ -236,301 +233,52 @@
   color: var(--kh-purple);
 }
 
-/* ============================ STRENGTHS & RAMP ============================ */
+/* ============================== FIRST STEPS ============================== */
 
-.kh-ramp-intro {
-  color: var(--color-text-secondary);
-  margin-bottom: var(--space-sm);
-}
-
-.kh-card-grid {
+.kh-steps-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-sm);
 }
 
 @media (min-width: 700px) {
-  .kh-card-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-.kh-strength-card,
-.kh-ramp-card {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-sm);
-}
-
-.kh-strength-card h4,
-.kh-ramp-card h4 {
-  font-family: var(--font-heading);
-  font-size: 1rem;
-  font-weight: 600;
-  margin-bottom: 0.4rem;
-  color: var(--color-text);
-}
-
-.kh-strength-card {
-  border-left: 3px solid var(--kh-direct);
-}
-
-.kh-ramp-card {
-  border-left: 3px solid var(--kh-ramp);
-}
-
-.kh-strength-card p,
-.kh-ramp-card p {
-  color: var(--color-text-secondary);
-  font-size: 0.92rem;
-  line-height: 1.6;
-}
-
-.kh-ramp-inmotion {
-  margin-top: 0.5rem;
-  color: var(--color-text) !important;
-}
-
-.kh-cert-note {
-  margin-top: var(--space-md);
-  padding: var(--space-sm);
-  background: var(--color-bg);
-  border-radius: var(--radius);
-  color: var(--color-text-secondary);
-  font-size: 0.92rem;
-}
-
-/* ============================== JD ACCORDION ============================== */
-
-.kh-legend {
-  list-style: none;
-  margin: 0 0 var(--space-sm);
-  padding: 0;
-  color: var(--color-text-secondary);
-  font-size: 0.9rem;
-}
-
-.kh-legend li {
-  padding: 0.25rem 0;
-}
-
-.kh-chip {
-  display: inline-block;
-  padding: 0.15rem 0.55rem;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 500;
-  margin-right: 0.4rem;
-  white-space: nowrap;
-}
-
-.kh-chip-direct {
-  background: rgba(15, 157, 120, 0.12);
-  color: var(--kh-direct);
-}
-
-.kh-chip-adjacent {
-  background: rgba(47, 111, 237, 0.12);
-  color: var(--kh-adjacent);
-}
-
-.kh-chip-ramp {
-  background: rgba(201, 121, 27, 0.12);
-  color: var(--kh-ramp);
-}
-
-.kh-accordion {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-}
-
-.kh-acc-item {
-  border-bottom: 1px solid var(--color-border);
-}
-
-.kh-acc-item:last-child {
-  border-bottom: none;
-}
-
-.kh-acc-heading {
-  margin: 0;
-}
-
-.kh-acc-trigger,
-.kh-acc-trigger:hover,
-.kh-acc-trigger:focus-visible {
-  background: var(--color-surface);
-}
-
-.kh-acc-trigger {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  padding: var(--space-sm);
-  text-align: left;
-  font-family: var(--font-body);
-  font-weight: 500;
-  color: var(--color-text);
-  transition: box-shadow 0.15s ease;
-}
-
-.kh-acc-trigger:hover,
-.kh-acc-trigger:focus-visible {
-  box-shadow: inset 0 0 0 1px var(--color-border);
-}
-
-.kh-acc-title {
-  flex: 1;
-  min-width: 140px;
-}
-
-.kh-acc-counts {
-  display: flex;
-  flex-wrap: wrap;
-}
-
-.kh-acc-icon {
-  width: 10px;
-  height: 10px;
-  border-right: 2px solid var(--color-text-secondary);
-  border-bottom: 2px solid var(--color-text-secondary);
-  transform: rotate(45deg);
-  transition: transform 0.2s ease;
-  flex-shrink: 0;
-}
-
-.kh-acc-item.is-open .kh-acc-icon {
-  transform: rotate(-135deg);
-}
-
-.kh-acc-panel {
-  overflow: hidden;
-  max-height: 0;
-  transition: max-height 0.25s ease;
-  background: var(--color-bg);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .kh-acc-panel,
-  .kh-acc-icon,
-  .kh-acc-trigger {
-    transition: none;
-  }
-}
-
-.kh-jd-row {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.4rem;
-  padding: var(--space-sm);
-  border-top: 1px solid var(--color-border);
-}
-
-.kh-jd-row:first-child {
-  border-top: none;
-}
-
-.kh-jd-point {
-  font-weight: 500;
-  color: var(--color-text);
-  font-size: 0.92rem;
-}
-
-.kh-jd-contribution {
-  color: var(--color-text-secondary);
-  font-size: 0.9rem;
-  line-height: 1.65;
-}
-
-.kh-jd-contribution .kh-chip {
-  text-transform: capitalize;
-  margin-right: 0.5rem;
-}
-
-@media (min-width: 768px) {
-  .kh-jd-row {
-    grid-template-columns: 1fr 1.4fr;
-    gap: var(--space-sm);
-  }
-}
-
-/* ============================== FIRST 90 DAYS ============================== */
-
-.kh-90-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-sm);
-}
-
-@media (min-width: 900px) {
-  .kh-90-grid {
+  .kh-steps-grid {
     grid-template-columns: 1fr 1fr 1fr;
   }
 }
 
-.kh-90-col {
+.kh-step-col {
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   padding: var(--space-sm);
 }
 
-.kh-90-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-}
-
-.kh-90-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.65rem;
-}
-
-.kh-90-list p {
-  margin: 0.05rem 0 0;
-  font-size: 0.9rem;
-  color: var(--color-text-secondary);
-  line-height: 1.6;
-}
-
-.kh-90-num {
-  flex-shrink: 0;
+.kh-step-num {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 1.4rem;
-  height: 1.4rem;
+  width: 1.6rem;
+  height: 1.6rem;
   border-radius: 50%;
-  font-size: 0.72rem;
-  font-weight: 700;
+  background: var(--kh-purple);
   color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
 }
 
-.kh-90-list li:nth-child(4n+1) .kh-90-num {
-  background: var(--kh-rotate-1);
+.kh-step-col h3 {
+  margin: 0 0 0.4rem;
 }
 
-.kh-90-list li:nth-child(4n+2) .kh-90-num {
-  background: var(--kh-rotate-2);
+.kh-step-col p {
+  color: var(--color-text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.6;
 }
 
-.kh-90-list li:nth-child(4n+3) .kh-90-num {
-  background: var(--kh-rotate-3);
-}
-
-.kh-90-list li:nth-child(4n+4) .kh-90-num {
-  background: var(--kh-rotate-4);
-}
-
-.kh-90-close {
+.kh-steps-close {
   margin-top: var(--space-md);
   font-family: var(--font-heading);
   font-weight: 600;

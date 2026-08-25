@@ -1,7 +1,7 @@
 // ==========================================================================
 // kohler.js — page-only behavior for the hidden Kohler page.
-// Handles: smooth scroll to Questions, the JD accordion, and the notes
-// fields (auto-grow, localStorage persistence).
+// Handles: smooth scroll to Questions, and the notes fields (auto-grow,
+// localStorage persistence).
 // ==========================================================================
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -22,63 +22,6 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   }
-
-  // ------------------------------------------------------------------
-  // JD accordion
-  // ------------------------------------------------------------------
-  var triggers = document.querySelectorAll(".kh-acc-trigger");
-
-  function openPanel(trigger) {
-    var panel = document.getElementById(trigger.getAttribute("aria-controls"));
-    if (!panel) return;
-    var item = trigger.closest(".kh-acc-item");
-
-    panel.hidden = false;
-    // Force layout so the browser registers the starting height (0) before
-    // animating to the measured height.
-    /* eslint-disable no-unused-expressions */
-    panel.offsetHeight;
-    /* eslint-enable no-unused-expressions */
-    panel.style.maxHeight = panel.scrollHeight + "px";
-
-    trigger.setAttribute("aria-expanded", "true");
-    if (item) item.classList.add("is-open");
-  }
-
-  function closePanel(trigger) {
-    var panel = document.getElementById(trigger.getAttribute("aria-controls"));
-    if (!panel) return;
-    var item = trigger.closest(".kh-acc-item");
-
-    panel.style.maxHeight = panel.scrollHeight + "px";
-    panel.offsetHeight;
-    panel.style.maxHeight = "0px";
-
-    trigger.setAttribute("aria-expanded", "false");
-    if (item) item.classList.remove("is-open");
-
-    var handleEnd = function () {
-      panel.hidden = true;
-      panel.removeEventListener("transitionend", handleEnd);
-    };
-
-    if (prefersReducedMotion) {
-      panel.hidden = true;
-    } else {
-      panel.addEventListener("transitionend", handleEnd);
-    }
-  }
-
-  triggers.forEach(function (trigger) {
-    trigger.addEventListener("click", function () {
-      var isOpen = trigger.getAttribute("aria-expanded") === "true";
-      if (isOpen) {
-        closePanel(trigger);
-      } else {
-        openPanel(trigger);
-      }
-    });
-  });
 
   // ------------------------------------------------------------------
   // Notes: auto-grow + localStorage persistence (debounced) + saved-state
