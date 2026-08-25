@@ -236,7 +236,16 @@
        on this site loads an external script — flagged here since it's a
        one-off exception, not a new site-wide pattern. -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.4/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+  <script>
+    // If cdnjs is ever unreachable (blocked network, outage), fall back to
+    // jsDelivr before moffin.js runs — otherwise the trend charts silently
+    // degrade to "chart library didn't load" for a reason that has nothing
+    // to do with the page itself.
+    if (typeof window.Chart === "undefined") {
+      document.write('<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"><\/script>');
+    }
+  </script>
 
   <script src="dataTable.js"></script>
   <script src="moffin.js"></script>

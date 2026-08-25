@@ -669,9 +669,14 @@
     table.className = "mf-pivot-table";
     var thead = document.createElement("thead");
     var headRow = document.createElement("tr");
-    ["Semana"].concat(accounts, ["Total"]).forEach(function (label) {
+    ["Semana"].concat(accounts, ["Total"]).forEach(function (label, idx) {
       var th = document.createElement("th");
       th.textContent = label;
+      // Every column but the first (Semana) holds right-aligned numbers
+      // below it — align the header the same way, or the header text sits
+      // at the left of a column whose values sit at the right, making the
+      // whole table look shifted one column off even though it isn't.
+      if (idx > 0) th.className = "is-numeric";
       headRow.appendChild(th);
     });
     thead.appendChild(headRow);
