@@ -12,13 +12,13 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Antonio Osuna — Product Owner</title>
+  <title>Antonio Osuna — Product Manager</title>
 
   <!-- Description, social preview (Open Graph / Twitter), and canonical URL —
        so search engines, AI research tools, and link previews (LinkedIn,
        Slack, email) all get accurate, complete context without needing to
        run any JavaScript. -->
-  <meta name="description" content="Antonio Osuna — Product Owner, Product Manager, and Business Analyst. I turn business goals into clear requirements, aligned teams, and user-friendly digital products, creating shared understanding from idea to delivery." />
+  <meta name="description" content="Antonio Osuna — Product Manager, Product Owner, and Business Analyst. I turn business goals into clear requirements, aligned teams, and user-friendly digital products, creating shared understanding from idea to delivery." />
   <link rel="canonical" href="https://tooniosuna.github.io/portfolio/" />
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Antonio Osuna — Product Owner" />
@@ -50,17 +50,17 @@
     "@type": "Person",
     "name": "Antonio Osuna",
     "alternateName": "Antonio Osuna Cibrian",
-    "jobTitle": "Product Owner | Product Manager | Business Analyst",
+    "jobTitle": "Product Manager | Product Owner | Business Analyst",
     "url": "https://tooniosuna.github.io/portfolio/",
     "image": "https://tooniosuna.github.io/portfolio/assets/profile_pic_bckg.png",
-    "description": "Product Owner with a product management mindset and a strong Business Analyst foundation. I turn business goals into clear requirements, aligned teams, and user-friendly digital products, creating shared understanding from idea to delivery.",
+    "description": "Product Manager and Product Owner with 4+ years in product roles and a strong Business Analyst foundation. I turn business goals into clear requirements, aligned teams, and user-friendly digital products.",
     "sameAs": [
       "https://www.linkedin.com/in/antonio-osuna/"
     ],
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Urso Core"
-    },
+    "worksFor": [
+      { "@type": "Organization", "name": "Leapwave Inc." },
+      { "@type": "Organization", "name": "Own Digital", "url": "https://owndigital.mx" }
+    ],
     "knowsAbout": [
       "Product Ownership",
       "Product Management",
@@ -69,7 +69,10 @@
       "Scrum",
       "SAFe",
       "Stakeholder Alignment",
-      "AI-Assisted Product Discovery and Delivery"
+      "AI-Assisted Product Discovery and Delivery",
+      "AI Prototyping",
+      "Product Analytics",
+      "Conversion Tracking"
     ]
   }
   </script>
@@ -164,8 +167,11 @@
             ><span class="cursor" aria-hidden="true"></span>
             <span class="sr-only" data-i18n="hero.srRoles">Product Owner, Product Manager, Business Analyst</span>
           </h1>
+          <p class="hero-summary" data-i18n="summary.p1">Product Manager and Product Owner with 4+ years in product roles and a strong Business Analyst foundation. I turn business goals into clear requirements, aligned teams, and user-friendly digital products.</p>
+          <p class="hero-location" data-i18n="summary.p2">Currently based in Mérida, MX. Open to relocation.</p>
           <p class="hero-cta">
-            <a href="demos/index.html" class="btn" data-i18n="hero.demosCta">See real demos &rarr;</a>
+            <a href="assets/AntonioOsunaCV.pdf" download class="btn" data-i18n="contact.downloadCv" data-i18n-href="contact.downloadCvHref">Download CV</a>
+            <a href="demos/index.html" class="btn btn-outline" data-i18n="hero.demosCta">See real demos &rarr;</a>
           </p>
         </div>
 
@@ -179,148 +185,15 @@
     <!-- "Experience" in the navbar jumps here — the start of the dissected
          CV content (summary → education → certifications → skills → the
          roles timeline, added in Slice 4). -->
-    <section id="experience" class="section summary">
-      <div class="container">
-        <h2 data-i18n="summary.heading">Professional summary</h2>
-        <p data-i18n="summary.p1">
-          Product Owner with a product management mindset and a strong Business
-          Analyst foundation. I turn business goals into clear requirements,
-          aligned teams, and user-friendly digital products, creating shared
-          understanding from idea to delivery.
-        </p>
-        <p data-i18n="summary.p2">Currently based in Cancún, MX. Open to relocation.</p>
-      </div>
-    </section>
 
     <!-- Education is the parent of both the degree itself and everything
          else education-related (certifications, professional development).
          One "Verify my credentials" link covers the whole section, since
          the Credentials page validates all of it — degree, cédula, and
          badges alike. -->
-    <section class="section education">
-      <div class="container">
-        <h2 data-i18n="education.heading">Education</h2>
-        <a href="credentials/index.html" class="verify-link" data-i18n="education.verifyLink">Verify my credentials &rarr;</a>
 
-        <div class="education-cards">
-          <div class="card education-card">
-            <h3 data-i18n="education.degreeTitle">Bachelor&rsquo;s Degree in Digital Business &amp; Software Engineering</h3>
-            <p class="education-meta" data-i18n="education.meta">Anahuac Mayab University &middot; M&eacute;rida, MX &middot; Aug 2016 &ndash; Jun 2020</p>
 
-            <div class="volunteer">
-              <h4 data-i18n="volunteer.heading">Leadership &amp; volunteer roles</h4>
-              <ul>
-                <li data-i18n="volunteer.item1">President of the Engineering Student Association</li>
-                <li data-i18n="volunteer.item2">COO at Genera</li>
-                <li data-i18n="volunteer.item3">Project Manager at Gente Nueva</li>
-                <li data-i18n="volunteer.item4">Frontend Developer at Gente Nueva</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="card cert-card">
-            <h3 data-i18n="certCard.heading">Certifications &amp; Professional Development</h3>
-            <!-- Names only — every validation link lives on the Credentials page. -->
-            <ul class="cert-list">
-              <li class="cert-item">
-                <span class="cert-name" data-i18n="cert.name1">AI for Product Owners</span>
-                <span class="badge-type">Skillsoft Badge</span>
-              </li>
-              <li class="cert-item">
-                <span class="cert-name" data-i18n="cert.name2">Software Product Management Proficiency</span>
-                <span class="badge-type">Skillsoft Badge</span>
-              </li>
-              <li class="cert-item">
-                <span class="cert-name" data-i18n="cert.name3">Google Foundations of Project Management</span>
-                <span class="badge-type">Coursera Certificate</span>
-              </li>
-              <li class="cert-item">
-                <span class="cert-name" data-i18n="cert.name4">IBM AI Product Manager</span>
-                <span class="badge-type">Coursera Certificate</span>
-                <span class="tag-progress" data-i18n="cert.inProgress">In progress</span>
-              </li>
-              <li class="cert-item">
-                <span class="cert-name" data-i18n="cert.name5">PSPO I (Professional Scrum Product Owner)</span>
-                <span class="badge-type">Scrum.org Professional Certificate</span>
-                <span class="tag-progress" data-i18n="cert.inProgress">In progress</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section skills">
-      <div class="container">
-        <h2 data-i18n="skills.heading">Skills &amp; tools</h2>
-
-        <div class="skills-group">
-          <h3 data-i18n="skills.groupCore">Core skills</h3>
-          <div class="chip-row">
-            <span class="chip" data-i18n="skills.core1">Product Ownership, Product Management, and Business Analysis</span>
-            <span class="chip" data-i18n="skills.core2">Stakeholder Alignment and Requirements Definition</span>
-            <span class="chip" data-i18n="skills.core3">Agile Product Delivery: Scrum, SAFe, PI Planning</span>
-            <span class="chip" data-i18n="skills.core4">AI-Assisted Product Discovery, Documentation, and Delivery</span>
-          </div>
-        </div>
-
-        <div class="skills-group">
-          <h3 data-i18n="skills.groupCollab">Product &amp; collaboration</h3>
-          <div class="chip-row">
-            <span class="chip">Jira</span>
-            <span class="chip">Confluence</span>
-            <span class="chip">Notion</span>
-            <span class="chip">Figma</span>
-            <span class="chip">Miro</span>
-            <span class="chip">monday.com</span>
-            <span class="chip">Visio</span>
-            <span class="chip">Lucidchart</span>
-          </div>
-        </div>
-
-        <div class="skills-group">
-          <h3 data-i18n="skills.groupAnalytics">Analytics &amp; data</h3>
-          <div class="chip-row">
-            <span class="chip">Power BI</span>
-            <span class="chip">Adobe Analytics</span>
-            <span class="chip">Google Analytics</span>
-            <span class="chip">Snowflake</span>
-            <span class="chip">SQL</span>
-            <span class="chip">Excel</span>
-            <span class="chip">EDI</span>
-          </div>
-        </div>
-
-        <div class="skills-group">
-          <h3 data-i18n="skills.groupAI">AI &amp; automation</h3>
-          <div class="chip-row">
-            <span class="chip">ChatGPT</span>
-            <span class="chip">Claude</span>
-            <span class="chip">Claude Code</span>
-            <span class="chip">Claude Cowork</span>
-            <span class="chip">Gemini</span>
-            <span class="chip">Google AI Studio</span>
-            <span class="chip">Atlassian Rovo</span>
-            <span class="chip">Microsoft Copilot</span>
-          </div>
-        </div>
-
-        <div class="skills-group">
-          <h3 data-i18n="skills.groupTech">Technical basics</h3>
-          <div class="chip-row">
-            <span class="chip">Power Automate</span>
-            <span class="chip">AppSheet</span>
-            <span class="chip">Python basics</span>
-            <span class="chip">HTML</span>
-            <span class="chip">CSS</span>
-            <span class="chip">JavaScript</span>
-            <span class="chip">CMS</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section roles">
+    <section id="experience" class="section roles">
       <div class="container">
         <h2 data-i18n="roles.heading">Roles &amp; experience</h2>
 
@@ -335,11 +208,34 @@
             <details class="card role-card">
               <summary>
                 <span class="role-header-text">
+                  <span class="role-title" data-i18n="roles.r0.title">Product Manager &mdash; Launch, Measurement &amp; AI-Assisted Delivery</span>
+                  <span class="role-meta" data-i18n="roles.r0.meta">Leapwave Inc. (US) &middot; Remote &middot; Oct 2026 &ndash; Present</span>
+                </span>
+                <svg class="role-toggle-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <div class="role-body">
+                <p class="role-summary" data-i18n="roles.r0.summary">I set up the systems that get clients&rsquo; digital work launched, measured, and running. I work in Claude Code connected to Linear, GitHub, and ad and analytics platforms, with human sign-off on anything a client sees. About 120 completed work items across five client teams (nonprofit, food and wine, local services).</p>
+                <ul>
+                  <li data-i18n="roles.r0.b1">Write QA plans, go-live checklists, and runbooks that take sites and campaigns from staging to live and keep them stable afterwards.</li>
+                  <li data-i18n="roles.r0.b2">Set up conversion tracking across Meta, Google, and TikTok, validated with real transactions before teams rely on the numbers, plus reporting on where customers and donors first came from.</li>
+                  <li data-i18n="roles.r0.b3">Create agent workflows and reusable skills for recurring work (testing, status, drafts, checks) so a small team can cover several clients well.</li>
+                  <li data-i18n="roles.r0.b4">Test and tune a chat-based site editor, write each client&rsquo;s rules for it, and train client staff to update their own sites.</li>
+                </ul>
+              </div>
+            </details>
+          </li>
+
+          <li class="timeline-item">
+            <details class="card role-card">
+              <summary>
+                <span class="role-header-text">
                   <span class="role-title-row">
-                    <span class="role-title" data-i18n="roles.r1.title">Product &amp; Business Analyst Consultant</span>
+                    <span class="role-title" data-i18n="roles.r1.title">Digital Solutions Consultant</span>
                     <a href="demos/event-wizard/index.html" class="demo-badge" data-i18n="roles.demoBadge">View demo</a>
                   </span>
-                  <span class="role-meta" data-i18n="roles.r1.meta">Urso Core &middot; Canc&uacute;n, MX &middot; May 2026 &ndash; Present</span>
+                  <span class="role-meta" data-i18n="roles.r1.meta">Own Digital (self-employed) &middot; M&eacute;rida, MX &middot; May 2026 &ndash; Present</span>
                 </span>
                 <svg class="role-toggle-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
                   <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -476,6 +372,122 @@
           </li>
 
         </ol>
+      </div>
+    </section>
+
+    <section class="section skills">
+      <div class="container">
+        <h2 data-i18n="skills.heading">Skills &amp; tools</h2>
+
+        <div class="skills-group">
+          <h3 data-i18n="skills.groupCore">Core skills</h3>
+          <div class="chip-row">
+            <span class="chip" data-i18n="skills.core1">Product Management, Product Ownership, and Business Analysis</span>
+            <span class="chip" data-i18n="skills.core2">Stakeholder Alignment and Requirements Definition</span>
+            <span class="chip" data-i18n="skills.core5">Epics, User Stories, Acceptance Criteria, and Functional Documentation</span>
+            <span class="chip" data-i18n="skills.core3">Agile Product Delivery: Scrum, SAFe, PI Planning</span>
+            <span class="chip" data-i18n="skills.core4">AI Prototyping and AI-Assisted Discovery, Documentation, and Delivery</span>
+            <span class="chip" data-i18n="skills.core6">Product Analytics and Conversion Tracking (Meta, Google, TikTok)</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h3 data-i18n="skills.groupCollab">Product &amp; collaboration</h3>
+          <div class="chip-row">
+            <span class="chip">Jira</span>
+            <span class="chip">Confluence</span>
+            <span class="chip">Linear</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">Notion</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Miro</span>
+            <span class="chip">monday.com</span>
+            <span class="chip">Visio</span>
+            <span class="chip">Lucidchart</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h3 data-i18n="skills.groupAnalytics">Analytics, data &amp; tracking</h3>
+          <div class="chip-row">
+            <span class="chip">GA4</span>
+            <span class="chip">Google Tag Manager</span>
+            <span class="chip">PostHog</span>
+            <span class="chip">Adobe Analytics</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">Snowflake</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Excel</span>
+            <span class="chip">EDI</span>
+            <span class="chip">Google Ads</span>
+            <span class="chip">Meta Pixel &amp; Conversions API</span>
+            <span class="chip">TikTok Pixel</span>
+          </div>
+        </div>
+
+        <div class="skills-group">
+          <h3 data-i18n="skills.groupAI">AI &amp; technical</h3>
+          <div class="chip-row">
+            <span class="chip">Claude Code (MCP)</span>
+            <span class="chip">Claude</span>
+            <span class="chip">Claude Cowork</span>
+            <span class="chip">ChatGPT</span>
+            <span class="chip">Gemini</span>
+            <span class="chip">Google AI Studio</span>
+            <span class="chip">Atlassian Rovo</span>
+            <span class="chip">Microsoft Copilot</span>
+            <span class="chip">Power Automate</span>
+            <span class="chip">AppSheet</span>
+            <span class="chip">Python basics</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">CMS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education">
+      <div class="container">
+        <h2 data-i18n="education.heading">Education &amp; credentials</h2>
+        <a href="credentials/index.html" class="verify-link" data-i18n="education.verifyLink">Verify my credentials &rarr;</a>
+
+        <div class="education-cards">
+          <div class="card education-card">
+            <h3 data-i18n="education.degreeTitle">Bachelor&rsquo;s Degree in Digital Business &amp; Software Engineering</h3>
+            <p class="education-meta" data-i18n="education.meta">Anahuac Mayab University &middot; M&eacute;rida, MX &middot; Aug 2016 &ndash; Jun 2020</p>
+          </div>
+
+          <div class="card cert-card">
+            <h3 data-i18n="certCard.heading">Certifications &amp; Professional Development</h3>
+            <!-- Names only — every validation link lives on the Credentials page. -->
+            <ul class="cert-list">
+              <li class="cert-item">
+                <span class="cert-name" data-i18n="cert.name1">AI for Product Owners</span>
+                <span class="badge-type">Skillsoft Badge</span>
+              </li>
+              <li class="cert-item">
+                <span class="cert-name" data-i18n="cert.name2">Software Product Management Proficiency</span>
+                <span class="badge-type">Skillsoft Badge</span>
+              </li>
+              <li class="cert-item">
+                <span class="cert-name" data-i18n="cert.name3">Google Foundations of Project Management</span>
+                <span class="badge-type">Coursera Certificate</span>
+              </li>
+              <li class="cert-item">
+                <span class="cert-name" data-i18n="cert.name4">IBM AI Product Manager</span>
+                <span class="badge-type">Coursera Certificate</span>
+                <span class="tag-progress" data-i18n="cert.inProgress">In progress</span>
+              </li>
+              <li class="cert-item">
+                <span class="cert-name" data-i18n="cert.name5">PSPO I (Professional Scrum Product Owner)</span>
+                <span class="badge-type">Scrum.org Professional Certificate</span>
+                <span class="tag-progress" data-i18n="cert.inProgress">In progress</span>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 

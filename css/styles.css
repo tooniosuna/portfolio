@@ -1476,3 +1476,96 @@ main[id] {
   color: var(--color-text-secondary);
   margin-bottom: var(--space-md);
 }
+
+/* ==========================================================================
+   HERO SUMMARY (home simplification, Dec 2026)
+   The professional summary now lives in the hero instead of its own section.
+   ========================================================================== */
+.hero-summary {
+  margin-top: var(--space-sm);
+  max-width: 52ch;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.hero-location {
+  margin-top: var(--space-xs);
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+.hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+/* ==========================================================================
+   SOFT GLOW (Dec 2026) — the Mellon deck's light mode, kept simple:
+   a clean hero with one soft glow at the top, a fixed glow behind the page
+   (no seams between sections), a halo on headings, and white cards with a
+   soft shadow that pick up a blue edge on hover.
+   ========================================================================== */
+:root {
+  --glow-1: rgba(70, 120, 255, 0.16);
+  --glow-2: rgba(70, 120, 255, 0.08);
+  --title-glow: rgba(44, 88, 214, 0.18);
+  --card-shadow: 0 1px 2px rgba(14, 26, 51, 0.04), 0 8px 24px rgba(14, 26, 51, 0.05);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(60vw 40vh at 50% -8%, var(--glow-1), transparent 70%),
+    radial-gradient(40vw 30vh at 100% 100%, var(--glow-2), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero: drop the diagonal-lines image for a clean band with the glow. */
+.hero-backdrop {
+  background-image:
+    radial-gradient(55vw 70% at 50% -10%, var(--glow-1), transparent 70%),
+    radial-gradient(35vw 60% at 80% 60%, var(--glow-2), transparent 70%);
+}
+
+.hero-title,
+.spm-title,
+.section h2,
+.spm-section h2 {
+  text-shadow: 0 0 44px var(--title-glow);
+}
+
+.card,
+.cert-item,
+.chip,
+.fit-table,
+.spm-short {
+  box-shadow: var(--card-shadow);
+}
+
+.card,
+.cert-item {
+  transition: border-color 0.3s ease;
+}
+
+.card:hover,
+.cert-item:hover,
+.role-card[open] {
+  border-color: rgba(44, 88, 214, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .cert-item {
+    transition: none;
+  }
+}

@@ -41,14 +41,14 @@
       "nav.demos": "Real Demos",
 
       "hero.greetingPrefix": "Hello! I’m",
-      "hero.srRoles": "Product Owner, Product Manager, Business Analyst",
+      "hero.srRoles": "Product Manager, Product Owner, Business Analyst",
       "hero.demosCta": "See real demos →",
 
       "summary.heading": "Professional summary",
-      "summary.p1": "Product Owner with a product management mindset and a strong Business Analyst foundation. I turn business goals into clear requirements, aligned teams, and user-friendly digital products, creating shared understanding from idea to delivery.",
-      "summary.p2": "Currently based in Cancún, MX. Open to relocation.",
+      "summary.p1": "Product Manager and Product Owner with 4+ years in product roles and a strong Business Analyst foundation. I turn business goals into clear requirements, aligned teams, and user-friendly digital products.",
+      "summary.p2": "Currently based in Mérida, MX. Open to relocation.",
 
-      "education.heading": "Education",
+      "education.heading": "Education & credentials",
       "education.verifyLink": "Verify my credentials →",
       "education.degreeTitle": "Bachelor’s Degree in Digital Business & Software Engineering",
       "education.meta": "Anahuac Mayab University · Mérida, MX · Aug 2016 – Jun 2020",
@@ -69,22 +69,38 @@
       "skills.heading": "Skills & tools",
       "skills.groupCore": "Core skills",
       "skills.groupCollab": "Product & collaboration",
-      "skills.groupAnalytics": "Analytics & data",
-      "skills.groupAI": "AI & automation",
+      "skills.groupAnalytics": "Analytics, data & tracking",
+      "skills.groupAI": "AI & technical",
       "skills.groupTech": "Technical basics",
-      "skills.core1": "Product Ownership, Product Management, and Business Analysis",
+      "skills.core1": "Product Management, Product Ownership, and Business Analysis",
       "skills.core2": "Stakeholder Alignment and Requirements Definition",
       "skills.core3": "Agile Product Delivery: Scrum, SAFe, PI Planning",
-      "skills.core4": "AI-Assisted Product Discovery, Documentation, and Delivery",
+      "skills.core4": "AI Prototyping and AI-Assisted Discovery, Documentation, and Delivery",
+      "skills.core5": "Epics, User Stories, Acceptance Criteria, and Functional Documentation",
+      "skills.core6": "Product Analytics and Conversion Tracking (Meta, Google, TikTok)",
 
       "roles.heading": "Roles & experience",
+
+      "roles.r0.title": "Product Manager — Launch, Measurement & AI-Assisted Delivery",
+
+      "roles.r0.meta": "Leapwave Inc. (US) · Remote · Oct 2026 – Present",
+
+      "roles.r0.summary": "I set up the systems that get clients’ digital work launched, measured, and running. I work in Claude Code connected to Linear, GitHub, and ad and analytics platforms, with human sign-off on anything a client sees. About 120 completed work items across five client teams (nonprofit, food and wine, local services).",
+
+      "roles.r0.b1": "Write QA plans, go-live checklists, and runbooks that take sites and campaigns from staging to live and keep them stable afterwards.",
+
+      "roles.r0.b2": "Set up conversion tracking across Meta, Google, and TikTok, validated with real transactions before teams rely on the numbers, plus reporting on where customers and donors first came from.",
+
+      "roles.r0.b3": "Create agent workflows and reusable skills for recurring work (testing, status, drafts, checks) so a small team can cover several clients well.",
+
+      "roles.r0.b4": "Test and tune a chat-based site editor, write each client’s rules for it, and train client staff to update their own sites.",
       "roles.demoBadge": "View demo",
 
-      "roles.r1.title": "Product & Business Analyst Consultant",
-      "roles.r1.meta": "Urso Core · Cancún, MX · May 2026 – Present",
-      "roles.r1.summary": "Independent consulting work helping small businesses define, build, and improve digital products, websites, AI-enabled workflows, and growth systems.",
+      "roles.r1.title": "Digital Solutions Consultant",
+      "roles.r1.meta": "Own Digital (self-employed) · Mérida, MX · May 2026 – Present",
+      "roles.r1.summary": "Independent practice helping small businesses in Mexico define, prototype, and launch websites, small apps, and AI-enabled workflows.",
       "roles.r1.b1": "Translate business needs into clear requirements, user flows, scope, and implementation plans.",
-      "roles.r1.b2": "Build and launch websites and digital experiences using SEO, structured data, analytics, HTML, CSS, JavaScript, and CMS tools.",
+      "roles.r1.b2": "Build working prototypes and small apps, and launch client websites with Claude Code, including SEO, structured data for AI search, analytics, and Meta Pixel / Google Tag Manager tracking.",
       "roles.r1.b3": "Work directly with business owners to prioritize scope, make tradeoffs, and move projects from idea to launch.",
 
       "roles.r2.title": "Product Owner / Senior Business Analyst — eCommerce Ordering & Reporting",
@@ -107,7 +123,7 @@
       "roles.r4.title": "Product Manager / Business Analyst — EdTech & Internal Platforms",
       "roles.r4.meta": "Red de Colegios Semper Altius · Mexico City, MX · Nov 2021 – Nov 2023",
       "roles.r4.summary": "Led digital product delivery, internal tool modernization, and business analysis for a national education network serving 70+ campuses and over 90,000 students and staff. Acted as the sole client-side product and analysis lead, responsible for requirements gathering, vendor management, platform delivery, stakeholder alignment, and training.",
-      "roles.r4.b1": "Directed three major software development initiatives from discovery to launch, managing requirements, vendor selection, contracts, delivery timelines, and post-release adoption.",
+      "roles.r4.b1": "Directed three parallel software initiatives (Admissions, Volunteer Programs, Academic Management System) from discovery to launch with a MXN 2.5M budget I owned, managing requirements, vendor selection, contracts, delivery timelines, and post-release adoption.",
       "roles.r4.b2": "Collaborated with cross-functional stakeholders to translate institutional needs into actionable product requirements.",
       "roles.r4.b3": "Delivered user onboarding and documentation; managed CMS and supported national Microsoft 365 operations across campuses.",
 
@@ -868,13 +884,14 @@
       // Confirmed with Antonio: role titles stay in English in both
       // languages — his Spanish CV keeps "Product Owner | Product
       // Management | Business Analysis" untranslated in the header too.
-      "hero.srRoles": "Product Owner, Product Manager, Business Analyst",
+      "hero.srRoles": "Product Manager, Product Owner, Business Analyst",
+      "hero.demosCta": "Ver demos reales →",
 
       "summary.heading": "Resumen profesional",
-      "summary.p1": "Product Owner con enfoque de Product Management y una sólida base en Análisis de Negocio. Transformo objetivos de negocio en requerimientos claros, equipos alineados y productos digitales intuitivos, generando un entendimiento compartido desde la idea hasta la entrega.",
-      "summary.p2": "Actualmente radicado en Cancún, MX. Abierto a reubicación.",
+      "summary.p1": "Product Manager y Product Owner con más de 4 años en roles de producto y una sólida base en Análisis de Negocio. Transformo objetivos de negocio en requerimientos claros, equipos alineados y productos digitales intuitivos.",
+      "summary.p2": "Actualmente radicado en Mérida, MX. Abierto a reubicación.",
 
-      "education.heading": "Educación",
+      "education.heading": "Educación y credenciales",
       "education.verifyLink": "Verificar mis credenciales →",
       "education.degreeTitle": "Ingeniería en Informática y Negocios Digitales",
       "education.meta": "Universidad Anáhuac Mayab · Mérida, MX · Ago 2016 – Jun 2020",
@@ -897,22 +914,38 @@
       "skills.heading": "Habilidades y herramientas",
       "skills.groupCore": "Habilidades principales",
       "skills.groupCollab": "Producto y colaboración",
-      "skills.groupAnalytics": "Analítica y datos",
-      "skills.groupAI": "IA y automatización",
+      "skills.groupAnalytics": "Analítica, datos y medición",
+      "skills.groupAI": "IA y fundamentos técnicos",
       "skills.groupTech": "Fundamentos técnicos",
-      "skills.core1": "Product Ownership, Product Management y Análisis de Negocio",
+      "skills.core1": "Product Management, Product Ownership y Análisis de Negocio",
       "skills.core2": "Alineación de stakeholders y definición de requerimientos",
       "skills.core3": "Entrega ágil de producto: Scrum, SAFe y PI Planning",
-      "skills.core4": "Product Discovery, documentación y entrega con apoyo de IA",
+      "skills.core4": "Prototipado con IA y discovery, documentación y entrega con apoyo de IA",
+      "skills.core5": "Épicas, historias de usuario, criterios de aceptación y documentación funcional",
+      "skills.core6": "Analítica de producto y medición de conversiones (Meta, Google, TikTok)",
 
       "roles.heading": "Experiencia laboral",
 
-      "roles.r1.title": "Consultor de Productos Digitales",
-      "roles.r1.meta": "Urso Core · Cancún, MX · May 2026 – Presente",
-      "roles.r1.summary": "Trabajo de consultoría independiente para ayudar a pequeñas empresas a definir, desarrollar y mejorar productos digitales, sitios web, flujos de trabajo habilitados por IA y sistemas orientados al crecimiento.",
+      "roles.r0.title": "Product Manager — Lanzamientos, Medición y Entrega Asistida por IA",
+
+      "roles.r0.meta": "Leapwave Inc. (EE. UU.) · Remoto · Oct 2026 – Presente",
+
+      "roles.r0.summary": "Implemento los sistemas que permiten lanzar, medir y mantener en operación el trabajo digital de los clientes. Trabajo en Claude Code conectado a Linear, GitHub y plataformas de publicidad y analítica, con aprobación humana en todo lo que ve un cliente. Cerca de 120 tareas completadas para cinco equipos de clientes (organizaciones sin fines de lucro, alimentos y vinos, servicios locales).",
+
+      "roles.r0.b1": "Elaboro planes de QA, checklists de salida a producción y runbooks que llevan sitios y campañas de staging a producción y los mantienen estables.",
+
+      "roles.r0.b2": "Configuro la medición de conversiones en Meta, Google y TikTok, validada con transacciones reales antes de usar los números, además de reportes que muestran de dónde vinieron originalmente los clientes y donantes.",
+
+      "roles.r0.b3": "Creo flujos con agentes y skills reutilizables (instrucciones para agentes de IA) para el trabajo recurrente (pruebas, estatus, borradores, revisiones), para que un equipo pequeño atienda bien a varios clientes.",
+
+      "roles.r0.b4": "Pruebo y ajusto un editor de sitios basado en chat, escribo las reglas de cada cliente y capacito a su equipo para actualizar su propio sitio.",
+
+      "roles.r1.title": "Consultor de Soluciones Digitales",
+      "roles.r1.meta": "Own Digital (independiente) · Mérida, MX · May 2026 – Presente",
+      "roles.r1.summary": "Consultoría independiente que ayuda a pequeñas empresas en México a definir, prototipar y lanzar sitios web, apps pequeñas y flujos de trabajo con IA.",
       "roles.r1.b1": "Traduzco necesidades de negocio en requerimientos claros, flujos de usuario, alcance y planes de implementación.",
-      "roles.r1.b2": "Desarrollo y publico sitios web y experiencias digitales utilizando SEO, datos estructurados, analítica, HTML, CSS, JavaScript y herramientas CMS.",
-      "roles.r1.b3": "Trabajo directamente con propietarios de negocios para priorizar el alcance, evaluar ventajas, y llevar los proyectos desde la idea hasta el lanzamiento.",
+      "roles.r1.b2": "Construyo prototipos funcionales y apps pequeñas, y lanzo sitios web de clientes con Claude Code, incluyendo SEO, datos estructurados para búsqueda con IA, analítica y medición con Meta Pixel / Google Tag Manager.",
+      "roles.r1.b3": "Trabajo directamente con propietarios de negocios para priorizar el alcance, evaluar ventajas y desventajas, y llevar los proyectos desde la idea hasta el lanzamiento.",
 
       // Title kept in English on purpose — matches the Spanish CV, which
       // leaves this one untranslated.
@@ -936,7 +969,7 @@
       "roles.r4.title": "Product Manager / Analista de Negocio — EdTech & Plataformas Internas",
       "roles.r4.meta": "Red de Colegios Semper Altius · CDMX, MX · Nov 2021 – Nov 2023",
       "roles.r4.summary": "Lideré la entrega de productos digitales, la modernización de herramientas internas y el Business Analysis para una red educativa nacional con más de 70 campus y más de 90,000 estudiantes y colaboradores. Actué como único responsable del lado del cliente para producto y análisis, a cargo del levantamiento de requerimientos, gestión de proveedores, entrega de plataformas, alineación de stakeholders y capacitación.",
-      "roles.r4.b1": "Dirigí tres importantes iniciativas de desarrollo de software desde discovery hasta el lanzamiento, gestionando requerimientos, selección de proveedores, contratos, tiempos de entrega y adopción posterior al lanzamiento.",
+      "roles.r4.b1": "Dirigí tres iniciativas de software en paralelo (Admisiones, Programas de Voluntariado y Sistema de Gestión Académica) desde discovery hasta el lanzamiento, con un presupuesto de MXN 2.5 millones a mi cargo, gestionando requerimientos, selección de proveedores, contratos, tiempos de entrega y adopción posterior al lanzamiento.",
       "roles.r4.b2": "Colaboré con stakeholders de distintas áreas para traducir necesidades institucionales en requerimientos de producto accionables.",
       "roles.r4.b3": "Impartí onboarding a usuarios y generé documentación; administré el CMS y apoyé la operación nacional de Microsoft 365 en los distintos campus.",
 
@@ -1681,8 +1714,8 @@
   // data-i18n string, since main.js types them out letter by letter
   // instead of writing them in directly — see getRoles() in main.js.
   // Confirmed with Antonio: these stay in English in both languages.
-  translations.en["hero.roles"] = ["Product Owner", "Product Manager", "Business Analyst"];
-  translations.es["hero.roles"] = ["Product Owner", "Product Manager", "Business Analyst"];
+  translations.en["hero.roles"] = ["Product Manager", "Product Owner", "Business Analyst"];
+  translations.es["hero.roles"] = ["Product Manager", "Product Owner", "Business Analyst"];
 
   function getStoredLang() {
     try {
